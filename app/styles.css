@@ -1,0 +1,62 @@
+/* TruePrice Friday — one stylesheet, system fonts only, no webfont. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f6f7f9; color: #16212e; font-size: 15px; line-height: 1.45; }
+.masthead { background: #0f2a4a; color: #fff; padding: 18px 22px 14px; }
+.brand { display: flex; gap: 12px; align-items: center; }
+.mark { width: 46px; height: 46px; border-radius: 10px; background: #f5a623; color: #0f2a4a; font-weight: 800; font-size: 20px; display: flex; align-items: center; justify-content: center; }
+h1 { margin: 0; font-size: 30px; letter-spacing: -0.5px; }
+.brand p { margin: 2px 0 0; color: #cfe0f2; font-size: 15px; }
+.strip { margin-top: 12px; border-top: 1px solid #2a4a6b; padding-top: 10px; color: #dce8f5; font-size: 13px; }
+main { max-width: 1180px; margin: 0 auto; padding: 16px 18px 8px; }
+h2 { font-size: 21px; margin: 6px 0 10px; color: #0f2a4a; }
+.sub { color: #4a5a6c; margin: -4px 0 12px; }
+.hero-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.card { background: #fff; border: 1px solid #d8dee6; border-radius: 12px; padding: 14px; }
+.card.hero { border-top: 5px solid #1a7f37; background: #fffdf5; }
+.card h3 { margin: 0 0 2px; font-size: 17px; }
+.spec { color: #5a6a7c; font-size: 13px; margin: 0 0 8px; }
+.price-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.sale { font-size: 30px; font-weight: 800; color: #0f2a4a; }
+.card .sale { font-size: 24px; }
+.usual { color: #7a8896; text-decoration: line-through; font-size: 15px; }
+.pct { background: #e6f4ea; color: #146c2e; font-weight: 700; border-radius: 6px; padding: 2px 7px; font-size: 14px; }
+.saved { color: #146c2e; font-weight: 700; font-size: 14px; }
+.badge { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 0.4px; border-radius: 5px; padding: 3px 8px; margin: 8px 0; }
+.badge.newlow, .newlow { background: #1a7f37; color: #fff; }
+.badge.strong, .strong { background: #d9ead3; color: #146c2e; }
+.badge.fair, .fair { background: #fde9c8; color: #7a4d00; }
+.badge.weak, .weak { background: #f3d2d2; color: #8c1d1d; }
+.why { font-size: 13px; color: #33414f; margin: 4px 0 8px; }
+.meta { font-size: 12px; color: #5a6a7c; margin: 0 0 10px; }
+.view { display: inline-block; font-weight: 700; color: #0b5cab; text-decoration: none; font-size: 14px; }
+.view:hover { text-decoration: underline; }
+#controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 18px 0 6px; background: #fff; border: 1px solid #d8dee6; border-radius: 12px; padding: 12px; }
+#controls input, #controls select { font: inherit; padding: 8px 10px; border: 1px solid #b9c4d0; border-radius: 8px; background: #fff; }
+#q { flex: 1 1 220px; min-width: 200px; }
+.count { flex-basis: 100%; margin: 2px 0 0; font-weight: 700; color: #0f2a4a; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 12px; }
+#compare { margin-top: 26px; }
+#compare-tables { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; font-size: 14px; }
+caption { text-align: left; font-weight: 800; font-size: 15px; padding: 10px 12px 4px; background: #fff; color: #0f2a4a; }
+th, td { padding: 8px 12px; text-align: left; border-top: 1px solid #e3e8ee; }
+th { color: #5a6a7c; font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+td.price { font-weight: 800; font-size: 16px; white-space: nowrap; }
+td.best { background: #e6f4ea; }
+.best-tag { background: #1a7f37; color: #fff; font-size: 11px; font-weight: 800; border-radius: 4px; padding: 2px 6px; margin-left: 6px; }
+#how { margin-top: 26px; background: #fff; border: 1px solid #d8dee6; border-radius: 12px; padding: 16px 18px; }
+#how ol { margin: 6px 0; padding-left: 20px; }
+#how li { margin-bottom: 6px; }
+.note { color: #5a6a7c; font-size: 13px; }
+footer { max-width: 1180px; margin: 0 auto; padding: 14px 18px 26px; color: #4a5a6c; font-size: 13px; }
+footer .legend { margin-top: 8px; }
+body.shot-compare #hero, body.shot-compare #grid-wrap { display: none; }
+@media (max-width: 900px) {
+  .hero-cards, .grid, #compare-tables { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  h1 { font-size: 24px; }
+  .hero-cards, .grid, #compare-tables { grid-template-columns: 1fr; }
+  .sale { font-size: 26px; }
+  main { padding: 12px 12px 4px; }
+}
